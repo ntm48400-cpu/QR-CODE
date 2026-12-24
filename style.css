@@ -1,0 +1,132 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  padding: 35px 20px;
+  border-bottom: 1px solid #351010;
+  text-align: center;
+}
+
+h1 {
+  font-size: 34px;
+  letter-spacing: 5px;
+  color: #ff2525;
+}
+
+h1 span {
+  color: white;
+}
+
+header p {
+  color: #777;
+  font-size: 10px;
+  margin-top: 10px;
+  letter-spacing: 3px;
+}
+
+main {
+  padding: 30px 18px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.panel {
+  background: #111;
+  border: 1px solid #391010;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+h2 {
+  color: #ff3030;
+  margin-bottom: 25px;
+  letter-spacing: 3px;
+}
+
+label {
+  display: block;
+  color: #aaa;
+  font-size: 11px;
+  margin: 18px 0 9px;
+}
+
+textarea, select {
+  width: 100%;
+  background: #080808;
+  border: 1px solid #492020;
+  color: white;
+  padding: 14px;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  background: #d71919;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+button:active {
+  background: #8e1010;
+}
+
+.secondary {
+  background: #222;
+  border: 1px solid #555;
+}
+
+#result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 25px;
+  gap: 15px;
+}
+
+#qrcode {
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  min-height: 0;
+}
+
+#qrcode img {
+  display: block;
+}
+
+#status {
+  color: #ff4545;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+footer {
+  text-align: center;
+  color: #555;
+  font-size: 9px;
+  padding: 30px 10px;
+}
